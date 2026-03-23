@@ -8,7 +8,8 @@ import com.opensymphony.xwork2.ActionInvocation;
 import com.opensymphony.xwork2.interceptor.AbstractInterceptor;
 
 public class RoleInterceptor extends AbstractInterceptor{
-	
+
+	private static final long serialVersionUID = -769278035988795723L;
 	private String allowedRole;
 	
 	 public void setAllowedRole(String allowedRole) {

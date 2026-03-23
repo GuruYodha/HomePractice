@@ -7,13 +7,14 @@ import javax.servlet.http.HttpSession;
 import org.apache.struts2.ServletActionContext;
 import org.springframework.beans.factory.annotation.Autowired;
 
-import com.opensymphony.xwork2.ActionSupport;
 import com.insurance.model.User;
 import com.insurance.service.UserService;
-import com.insurance.util.PasswordUtil;
+import com.opensymphony.xwork2.ActionSupport;
 
 public class LoginAction extends ActionSupport{
-	 	private String username;
+	 
+	private static final long serialVersionUID = -4036982555290451147L;
+		private String username;
 	    private String password;
 	 
 	    

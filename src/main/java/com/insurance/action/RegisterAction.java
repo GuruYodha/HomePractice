@@ -8,6 +8,7 @@ import com.opensymphony.xwork2.ActionSupport;
 
 public class RegisterAction extends ActionSupport{
 	
+	private static final long serialVersionUID = 1525599308179403760L;
 	private String username;
     private String password;
     private String fullName;

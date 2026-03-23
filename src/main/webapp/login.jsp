@@ -26,17 +26,19 @@ body { font-family: Arial; background:#f2f2f2; }
 
 <s:form action="login" method="post">
 
-    <!-- 🔴 Action Error -->
+  
     <s:actionerror cssClass="error"/>
 
-    <!-- 🟡 Success message (after register) -->
+    
     <s:actionmessage cssClass="success"/>
 
     Username:
+    <br>
     <s:textfield name="username"/>
     <s:fielderror fieldName="username" cssClass="fieldError"/>
 
     Password:
+    <br>
     <s:password name="password"/>
     <s:fielderror fieldName="password" cssClass="fieldError"/>
 

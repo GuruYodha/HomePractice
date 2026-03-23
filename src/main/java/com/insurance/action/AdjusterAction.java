@@ -4,7 +4,10 @@ import com.opensymphony.xwork2.ActionSupport;
 
 public class AdjusterAction extends ActionSupport {
 
-    public String execute() {
+  
+	private static final long serialVersionUID = -3941599721466917687L;
+
+	public String execute() {
         
         return SUCCESS;
     }

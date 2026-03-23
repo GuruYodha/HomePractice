@@ -38,21 +38,25 @@ body {
 		<s:form action="register" method="post">
 			
     Full Name:
+    <br>
     <s:textfield name="fullName" />
 			<s:fielderror fieldName="fullName" cssClass="fieldError" />
 
 			
     Username:
+    <br>
     <s:textfield name="username" />
 			<s:fielderror fieldName="username" cssClass="fieldError" />
 
 			
     Password:
+    <br>
     <s:password name="password" />
 			<s:fielderror fieldName="password" cssClass="fieldError" />
 
 			
     Confirm Password:
+    <br>
     <s:password name="confirmPassword" />
 			<s:fielderror fieldName="confirmPassword" cssClass="fieldError" />
 
