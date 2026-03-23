@@ -1,0 +1,129 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.student</groupId>
+  <artifactId>StudentProject</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <packaging>war</packaging>
+
+<dependencies>
+
+<!-- Servlet API -->
+
+<dependency>
+<groupId>javax.servlet</groupId>
+<artifactId>javax.servlet-api</artifactId>
+<version>4.0.1</version>
+<scope>provided</scope>
+</dependency>
+
+<!-- Struts 2 -->
+
+<dependency>
+<groupId>org.apache.struts</groupId>
+<artifactId>struts2-core</artifactId>
+<version>2.5.33</version>
+</dependency>
+
+<dependency>
+<groupId>org.apache.struts</groupId>
+<artifactId>struts2-spring-plugin</artifactId>
+<version>2.5.33</version>
+</dependency>
+
+<dependency>
+    <groupId>org.apache.struts</groupId>
+    <artifactId>struts2-json-plugin</artifactId>
+    <version>2.5.33</version> <!-- match your Struts2 version -->
+</dependency>
+
+
+<!-- Spring -->
+
+<dependency>
+<groupId>org.springframework</groupId>
+<artifactId>spring-core</artifactId>
+<version>5.3.30</version>
+</dependency>
+
+<dependency>
+<groupId>org.springframework</groupId>
+<artifactId>spring-beans</artifactId>
+<version>5.3.30</version>
+</dependency>
+
+<dependency>
+<groupId>org.springframework</groupId>
+<artifactId>spring-context</artifactId>
+<version>5.3.30</version>
+</dependency>
+
+<dependency>
+<groupId>org.springframework</groupId>
+<artifactId>spring-web</artifactId>
+<version>5.3.30</version>
+</dependency>
+
+<dependency>
+<groupId>org.springframework</groupId>
+<artifactId>spring-orm</artifactId>
+<version>5.3.30</version>
+</dependency>
+
+<!-- Hibernate -->
+
+<dependency>
+<groupId>org.hibernate</groupId>
+<artifactId>hibernate-core</artifactId>
+<version>5.6.15.Final</version>
+</dependency>
+
+<!-- PGSQL Connector -->
+
+<dependency>
+    <groupId>org.postgresql</groupId>
+    <artifactId>postgresql</artifactId>
+    <version>42.7.3</version>
+</dependency>
+
+<!-- JSTL -->
+
+<dependency>
+<groupId>javax.servlet</groupId>
+<artifactId>jstl</artifactId>
+<version>1.2</version>
+</dependency>
+
+<!-- Log4j2 API and Core -->
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-api</artifactId>
+    <version>2.20.0</version>
+</dependency>
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-core</artifactId>
+    <version>2.20.0</version>
+</dependency>
+
+<!-- Optional: SLF4J binding -->
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-slf4j-impl</artifactId>
+    <version>2.20.0</version>
+</dependency>
+
+<dependency>
+<groupId>at.favre.lib</groupId>
+<artifactId>bcrypt</artifactId>
+<version>0.10.2</version>
+</dependency>
+
+<dependency>
+   <groupId>org.mindrot</groupId>
+   <artifactId>jbcrypt</artifactId>
+   <version>0.4</version>
+</dependency>
+
+</dependencies>
+
+</project>

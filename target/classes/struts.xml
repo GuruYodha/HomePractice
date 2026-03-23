@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE struts PUBLIC
+"-//Apache Software Foundation//DTD Struts Configuration 2.5//EN"
+"http://struts.apache.org/dtds/struts-2.5.dtd">
+
+<struts>
+
+	<package name="default" namespace="/" extends="struts-default">
+
+	
+		<interceptors>
+			<interceptor name="roleInterceptor"
+				class="com.insurance.interceptor.RoleInterceptor" />
+		</interceptors>
+		
+		<action name="login" method="login"
+			class="com.insurance.action.LoginAction">
+			
+			<result name="input">login.jsp</result>
+			<result name="adjusterDashboard" type="redirect">adjusterDashboard</result>
+			<result name="customerDashboard" type="redirect">customerDashboard</result>
+		</action>
+
+		<action name="register" method="register"
+			class="com.insurance.action.RegisterAction">
+			<result name="input">register.jsp</result>
+			<result name="login">login.jsp</result>
+		</action>
+
+	
+		<action name="adjusterDashboard"
+			class="com.insurance.action.AdjusterAction">
+
+			<interceptor-ref name="roleInterceptor">
+				<param name="allowedRole">ADJUSTER</param>
+			</interceptor-ref>
+
+			<result name="success">adjuster.jsp</result>
+			<result name="login">login.jsp</result>
+			<result name="unauthorized">unauthorized.jsp</result>
+		</action>
+
+		
+		<action name="customerDashboard"
+			class="com.insurance.action.CustomerAction">
+
+			<interceptor-ref name="roleInterceptor">
+				<param name="allowedRole">CUSTOMER</param>
+			</interceptor-ref>
+
+			<result name="success">customer.jsp</result>
+			<result name="login">login.jsp</result>
+			<result name="unauthorized">unauthorized.jsp</result>
+		</action>
+		
+		<action name="logout" class="com.insurance.action.LoginAction" method="logout">
+    <result name="success">login.jsp</result>
+    <result name="input">login.jsp</result> 
+</action>
+
+	</package>
+
+</struts>
